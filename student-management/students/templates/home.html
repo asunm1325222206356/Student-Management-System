@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2ff, #f8fafc);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 600px;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .icon {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+
+        .subtitle {
+            color: #64748b;
+            font-size: 17px;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            border-radius: 9px;
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .primary {
+            background: #1e3a8a;
+        }
+
+        .primary:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .secondary {
+            background: #0f766e;
+        }
+
+        .secondary:hover {
+            background: #0d9488;
+            transform: translateY(-2px);
+        }
+
+        .admin {
+            background: #475569;
+        }
+
+        .admin:hover {
+            background: #334155;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 35px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="icon">🎓</div>
+
+        <h1>Student Management System</h1>
+
+        <p class="subtitle">
+            Manage student information quickly and efficiently
+        </p>
+
+        <div class="buttons">
+
+            <a href="/add/" class="btn primary">
+                + Add Student
+            </a>
+
+            <a href="/students/" class="btn secondary">
+                👥 View Students
+            </a>
+
+            <a href="/admin/" class="btn admin">
+                ⚙ Admin Panel
+            </a>
+
+        </div>
+
+        <div class="footer">
+            Student Management System • Django Project
+        </div>
+
+    </div>
+
+</body>
+</html>

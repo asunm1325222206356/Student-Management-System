@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student List</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 30px;
+        }
+
+        .student {
+            padding: 20px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        .student strong {
+            font-size: 20px;
+            color: #1e3a8a;
+        }
+
+        .student p {
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 9px 15px;
+            margin-right: 8px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: white;
+            background: #1e3a8a;
+        }
+
+        .delete {
+            background: #dc2626;
+        }
+
+        .add {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #1e3a8a;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+
+        .home {
+            display: block;
+            margin-top: 15px;
+            color: #1e3a8a;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student List</h1>
+
+    {% for student in students %}
+
+    <div class="student">
+
+        <strong>{{ student.name }}</strong>
+
+        <p>
+            📧 Email: {{ student.email }}<br>
+            📱 Phone: {{ student.phone }}<br>
+            🎓 Course: {{ student.course }}
+        </p>
+
+        <a class="btn" href="/edit/{{ student.id }}/">Edit</a>
+
+        <a class="btn delete" href="/delete/{{ student.id }}/">Delete</a>
+
+    </div>
+
+    {% empty %}
+
+        <p>No students added yet.</p>
+
+    {% endfor %}
+
+    <a class="add" href="/add/">+ Add New Student</a>
+
+    <a class="home" href="/">← Back to Home</a>
+
+</div>
+
+</body>
+</html>
