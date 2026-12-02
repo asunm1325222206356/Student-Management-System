@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-uu9j025y-0(8rdhh_b!mxd_h5um$$0n8h*q^fpg0u9j=t6j+sp
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["student-management-system-oms9.onrender.com"]
 
 
 # Application definition
